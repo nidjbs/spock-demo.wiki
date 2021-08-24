@@ -209,4 +209,4 @@ def "where 模式测试#caseName"() {
 
 上述@Unroll注解的作用是，执行的测试用例中含有caseName，能更好的定位失败的用例。
 执行效果：
-![输入图片说明](https://images.gitee.com/uploads/images/2021/0822/231638_2750f338_5481046.png "屏幕截图.png")
+
